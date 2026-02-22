@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "An app or product for cheerleaders that protects their palms from shoes during stunts",
+  "architectural_notes": [
+    "Towers are the most common stunts where palm protection is needed"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-landing-page-that-showcases-a-palm-protection-product-designed-specifically-for-cheerleaders-to-wear-during-stunts-to-protect-their-palms-from-shoes",
+      "title": "Create a landing page that showcases a palm protection product designed specifically for cheerleaders to wear during stunts to protect their palms from shoes",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-product-features-including-material-properties-sizing-information-and-how-the-palm-guard-protects-against-shoe-contact-during-stunts",
+      "title": "Display product features including material properties, sizing information, and how the palm guard protects against shoe contact during stunts",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-include-imagery-showing-cheerleaders-performing-stunts-to-contextualize-the-product-use-case",
+      "title": "Include imagery showing cheerleaders performing stunts to contextualize the product use case",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-vibrant-energetic-visual-design-theme-with-bold-colors-dynamic-typography-and-athletic-styling-that-appeals-to-cheerleaders-and-conveys-movement-safety-and-performance",
+      "title": "Apply a vibrant, energetic visual design theme with bold colors, dynamic typography, and athletic styling that appeals to cheerleaders and conveys movement, safety, and performance",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-all-references-to-the-product-name-from-cheer-palm-guard-or-similar-to-palm-pal-throughout-the-application-including-the-page-title-hero-section-headline-and-any-other-mentions-of-the-product-name",
+      "title": "Update all references to the product name from 'Cheer Palm Guard' or similar to 'Palm Pal' throughout the application, including the page title, hero section headline, and any other mentions of the product name",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-emphasize-towers-as-the-most-common-stunt-where-palm-protection-is-needed-in-the-context-section-or-how-it-works-section-highlighting-that-towers-are-performed-often-and-require-palm-guards",
+      "title": "Emphasize towers as the most common stunt where palm protection is needed in the context section or how-it-works section, highlighting that towers are performed often and require palm guards",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [],
+  "gameProjectType": "none",
+  "projectName": "Cheer Palm Guard",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

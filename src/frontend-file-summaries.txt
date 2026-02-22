@@ -1,0 +1,13 @@
+{
+  "frontend/src/App.tsx": "Main application component that composes all landing page sections (hero, benefits, features, how-it-works, context, footer) into a complete single-page layout.",
+  "frontend/src/components/HeroSection.tsx": "Hero section featuring vibrant gradient background with cheerleading hero image, bold headline including \"Palm Pal\" product name, and call-to-action buttons",
+  "frontend/src/components/BenefitsSection.tsx": "Benefits section displaying four key value propositions with \"Palm Pal\" in the section heading",
+  "frontend/src/components/FeaturesSection.tsx": "Features section showcasing product specifications with \"Palm Pal\" referenced in the descriptive copy alongside the product image",
+  "frontend/src/components/HowItWorksSection.tsx": "How-it-works section explaining the three-step usage process with emphasis on towers as the most frequently performed stunt requiring palm protection",
+  "frontend/src/components/ContextSection.tsx": "Context section prominently featuring towers at the top of the stunt use cases list with a highlighted callout box explaining towers as the most common stunt requiring Palm Pal protection, plus testimonial",
+  "frontend/src/components/Footer.tsx": "Footer component with quick links, support information, and required caffeine.ai attribution with UTM tracking.",
+  "frontend/src/index.css": "Global styles with custom OKLCH color system featuring vibrant magenta/pink primary, purple secondary, and teal/green accent colors for an energetic athletic aesthetic.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom color tokens including accent-bright variant and Inter font family for clean, modern typography.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file for React Query hooks (no backend data fetching needed for this static landing page).",
+  "frontend/index.html": "HTML entry point with page title updated to \"Palm Pal\""
+}

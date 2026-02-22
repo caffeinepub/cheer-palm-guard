@@ -1,0 +1,47 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-all-references-to-the-product-name-from-cheer-palm-guard-or-similar-to-palm-pal-throughout-the-application-including-the-page-title-hero-section-headline-and-any-other-mentions-of-the-product-name",
+      "featureTitle": "Update all references to the product name from 'Cheer Palm Guard' or similar to 'Palm Pal' throughout the application, including the page title, hero section headline, and any other mentions of the product name",
+      "files": [
+        "frontend/index.html",
+        "frontend/src/components/BenefitsSection.tsx",
+        "frontend/src/components/ContextSection.tsx",
+        "frontend/src/components/FeaturesSection.tsx",
+        "frontend/src/components/HeroSection.tsx",
+        "frontend/src/components/HowItWorksSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-emphasize-towers-as-the-most-common-stunt-where-palm-protection-is-needed-in-the-context-section-or-how-it-works-section-highlighting-that-towers-are-performed-often-and-require-palm-guards",
+      "featureTitle": "Emphasize towers as the most common stunt where palm protection is needed in the context section or how-it-works section, highlighting that towers are performed often and require palm guards",
+      "files": [
+        "frontend/src/components/ContextSection.tsx",
+        "frontend/src/components/HowItWorksSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

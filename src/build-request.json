@@ -1,0 +1,58 @@
+{
+  "kind": "build_request",
+  "title": "Update product name to Palm Pal and highlight towers stunt",
+  "projectName": "Palm Pal",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-5",
+      "text": "Update all references to the product name from 'Cheer Palm Guard' or similar to 'Palm Pal' throughout the application, including the page title, hero section headline, and any other mentions of the product name",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-final"
+        ],
+        "quotes": [
+          "the product is call a palm pal"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The HTML page title displays 'Palm Pal'",
+        "The hero section headline includes 'Palm Pal' as the product name",
+        "All visible text references use 'Palm Pal' consistently"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Emphasize towers as the most common stunt where palm protection is needed in the context section or how-it-works section, highlighting that towers are performed often and require palm guards",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-final"
+        ],
+        "quotes": [
+          "towers are the stunts for often"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Towers stunt is prominently featured as a key use case",
+        "The frequency or importance of towers is communicated to users",
+        "The messaging connects towers specifically to the need for palm protection"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not change the backend (it is currently empty and unused)",
+    "Maintain the existing vibrant, athletic visual design theme",
+    "Preserve the current page structure and section layout"
+  ],
+  "nonGoals": [
+    "Adding new sections or pages",
+    "Changing the color scheme or overall design aesthetic",
+    "Implementing backend functionality or data storage"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}
